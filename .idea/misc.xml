@@ -14,6 +14,7 @@
         <option value="$PROJECT_DIR$/event-driven-system/pom.xml" />
         <option value="$PROJECT_DIR$/caching-technology/pom.xml" />
         <option value="$PROJECT_DIR$/event-driven-system/event-application/pom.xml" />
+        <option value="$PROJECT_DIR$/caching-technology/cache-system/pom.xml" />
       </list>
     </option>
   </component>

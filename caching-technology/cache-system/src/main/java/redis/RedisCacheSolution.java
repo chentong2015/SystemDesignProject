@@ -1,8 +1,8 @@
-package project;
+package redis;
 
 import org.springframework.data.redis.core.StringRedisTemplate;
-import project.model.Order;
-import project.model.OrderService;
+import redis.model.Order;
+import redis.model.OrderService;
 
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.Lock;
@@ -14,7 +14,7 @@ public class RedisCacheSolution {
     private BloomFilterCache bloomFilterCache;
     private StringRedisTemplate redisTemplate;
 
-    // 此处使用JVM级别锁来测试 //
+    // TODO. 此处使用JVM级别锁来模拟分布式锁
     private final Lock distributedLock = new ReentrantLock();
 
     public String findOrder4(int id) {

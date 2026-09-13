@@ -1,4 +1,4 @@
-package project.bloom_filter;
+package redis.bloom_filter;
 
 import org.springframework.dao.DataAccessException;
 import org.springframework.data.redis.connection.RedisConnection;

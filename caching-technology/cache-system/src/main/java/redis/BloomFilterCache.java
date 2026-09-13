@@ -1,7 +1,7 @@
-package project;
+package redis;
 
-import project.bloom_filter.CustomBloomFilter;
-import project.model.Order;
+import redis.bloom_filter.CustomBloomFilter;
+import redis.model.Order;
 
 import java.util.List;
 

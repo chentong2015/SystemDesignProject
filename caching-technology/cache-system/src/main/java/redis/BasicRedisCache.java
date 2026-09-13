@@ -1,7 +1,7 @@
-package project;
+package redis;
 
-import project.model.Order;
-import project.model.OrderService;
+import redis.model.Order;
+import redis.model.OrderService;
 import org.springframework.data.redis.core.StringRedisTemplate;
 
 import java.util.concurrent.TimeUnit;

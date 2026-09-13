@@ -1,4 +1,4 @@
-package project.model;
+package redis.model;
 
 import java.util.ArrayList;
 import java.util.List;

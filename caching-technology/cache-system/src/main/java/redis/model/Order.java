@@ -1,4 +1,4 @@
-package project.model;
+package redis.model;
 
 public class Order {
 
