@@ -3,8 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/SystemDesignProject.iml" filepath="$PROJECT_DIR$/SystemDesignProject.iml" />
-      <module fileurl="file://$PROJECT_DIR$/caching-technology/caching-technology.iml" filepath="$PROJECT_DIR$/caching-technology/caching-technology.iml" />
-      <module fileurl="file://$PROJECT_DIR$/event-driven-system/event-driven-system.iml" filepath="$PROJECT_DIR$/event-driven-system/event-driven-system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/cache/caching-technology.iml" filepath="$PROJECT_DIR$/cache/caching-technology.iml" />
+      <module fileurl="file://$PROJECT_DIR$/event-driven/event-driven-system.iml" filepath="$PROJECT_DIR$/event-driven/event-driven-system.iml" />
       <module fileurl="file://$PROJECT_DIR$/system-concurrency/flash-sale-system/flash-sale-system.iml" filepath="$PROJECT_DIR$/system-concurrency/flash-sale-system/flash-sale-system.iml" />
     </modules>
   </component>

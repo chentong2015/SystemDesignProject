@@ -1,4 +1,4 @@
-TODO. 负载均衡器能够处理的traffic流量
+TODO. 负载均衡器将高并发请求均衡到不同服务来处理
 1. NGINX — An HTTP load balancer with SSL termination support.
 2. HAProxy — A TCP load balancer.
 3. Balance — Open-source TCP load balancer.
