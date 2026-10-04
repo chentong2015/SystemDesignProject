@@ -14,3 +14,7 @@ Anonymous Voting vs Real-name Voting
 - 如何保证匿名投票不会被重复计票 ?
 - 为匿名投票生成随机唯一ID ?
 - 实名投票通过用户ID来修改 ?
+
+Privacy Concerns
+不要显示任何User是否投递过的信息
+Error: This user does not have an account on this website
