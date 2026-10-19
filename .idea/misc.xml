@@ -17,6 +17,8 @@
         <option value="$PROJECT_DIR$/caching-technology/cache-system/pom.xml" />
         <option value="$PROJECT_DIR$/cache/cache-system/pom.xml" />
         <option value="$PROJECT_DIR$/event-driven/event-application/pom.xml" />
+        <option value="$PROJECT_DIR$/concurrency/load-balancer/pom.xml" />
+        <option value="$PROJECT_DIR$/concurrency/rate-limiter/pom.xml" />
       </list>
     </option>
   </component>
