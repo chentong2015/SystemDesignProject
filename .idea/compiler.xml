@@ -7,6 +7,8 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="cache-system" />
+        <module name="rate-limiter" />
+        <module name="load-balancer" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -15,8 +17,6 @@
       <module name="event-driven-system" target="17" />
       <module name="flash-sale-system" target="17" />
       <module name="high-spike-system" target="17" />
-      <module name="load-balancer" target="17" />
-      <module name="rate-limiter" target="17" />
       <module name="system-concurrency" target="17" />
     </bytecodeTargetLevel>
   </component>
